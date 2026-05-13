@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create div with image and paragraph as child</title>
+    <script  src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+<body>
+    <div id = "root"></div>
+    <script>
+        var e = React.createElement('div',null,React.createElement('p',null,"this is paragraph element written in the div tag"),
+        React.createElement('img', {
+          src: "https://images.pexels.com/photos/97533/pexels-photo-97533.jpeg?cs=srgb&dl=animal-avian-bird-97533.jpg&fm=jpg",
+          width: "300",
+          height: "300",
+        }));
+        ReactDOM.render(e, document.getElementById('root'));
+    </script>
+</body>
+</html>

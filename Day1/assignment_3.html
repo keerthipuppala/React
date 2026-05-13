@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create 2 div's within div and one div contain h2 amnd img and 2nd div contain 4 anchor elements
+    </title>
+    <script  src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+<body>
+    <div id = "root"></div>
+    <script>
+        var e = React.createElement('div',null,
+        React.createElement('div',null,
+        React.createElement('h2',null,"this is h2 element in the 1st div"),
+        React.createElement('img',{src: "https://images.pexels.com/photos/97533/pexels-photo-97533.jpeg?cs=srgb&dl=animal-avian-bird-97533.jpg&fm=jpg", alt: "Image", width: "200px", height: "150px"})),
+        React.createElement('div',null,
+        React.createElement('a',{href: "https://www.google.com"}, "visit Google"),React.createElement('br',null),
+        React.createElement('a',{href: "https://www.facebook.com"}, "visit Facebook"),React.createElement('br',null),
+        React.createElement('a',{href: "https://www.twitter.com"}, "visit Twitter"),React.createElement('br',null),
+        React.createElement('a',{href: "https://www.linkedin.com"}, "visit LinkedIn")));
+        ReactDOM.render(e, document.getElementById('root'));
+    </script>
+</html>

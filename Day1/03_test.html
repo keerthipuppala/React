@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button and Paragraph Components</title>
+    <script  src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+<body>
+    <div id="root"></div>
+    <script>
+        var e = React.createElement('div', null,
+            React.createElement('button', null, 'Click Me'),
+            React.createElement('p', null, 'This is a paragraph.'),React.createElement("img", {
+          src: "https://static.xx.fbcdn.net/rsrc.php/y0/r/U45qBJmWVHU.webp",
+          width: "300",
+          height: "300",
+        }),
+        );
+        
+        ReactDOM.render(e, document.getElementById('root'));
+    </script>
+</body>
+</html>

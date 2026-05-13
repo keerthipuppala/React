@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>createing order list with 4 list items</title>
+    <script  src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+</head>
+<body>
+    <div id = "OrderList"></div>
+    <script>
+        var OL = React.createElement('ol',null,
+            React.createElement('li', null, 'First Item'),
+            React.createElement('li', null, 'Second Item'),
+            React.createElement('li', null, 'Third Item'),
+            React.createElement('li', null, 'Fourth Item')
+        );
+        ReactDOM.render(OL, document.getElementById('OrderList'));
+    </script>
+</body>
+</html>
