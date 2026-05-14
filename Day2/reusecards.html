@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Reusable Cards</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      .container {
+        display: flex;
+        justify-content: space-evenly;
+      }
+      #card-container {
+        border: 1px solid black;
+            width: 250px;
+            padding: 10px;
+            box-shadow: 0 0 10px black;
+            text-align: center;
+            margin: 20px auto;
+      }
+    </style>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      function createCard() {
+        return (
+          <div id="card-container">
+            <img
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+              width="200"
+              height="200"
+            />
+            <h3> nature image </h3>
+          </div>
+        );
+      }
+
+      function cardContainer() {
+        return (
+          <div className="container">
+            {createCard()}
+            {createCard()}
+            {createCard()}
+            {createCard()}
+          </div>
+        );
+      }
+
+      ReactDOM.render(cardContainer(), document.getElementById("root"));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title>Reusable Cards</title>
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <script src = "https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src = "https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src = "https://unpkg.com/@babel/standalone/babel.min.js"></script>
+        <style>
+            #container{
+                border: 1px solid black;
+                padding: 10px;
+                margin: 10px;
+                height: 150px;
+                width: 300px;
+                box-shadow: 2px 2px 5px black;
+            }
+        </style>
+    </head>
+    <body>
+        <div id = "root"></div>
+        <script type = "text/babel">
+            function F1(info){
+                return (
+                    <div id = "container">
+                        <h1> {info.title} </h1>
+                        <p> {info.desc} </p>
+                    </div>
+                );
+            }
+            function App(){
+                return (
+                    <div>
+                        <F1 title = {"React Js"} desc = {"React Js is a JavaScript library for building user interfaces."}/>
+                        <F1 title = {"Angular Js"} desc = {"Angular Js is a JavaScript framework for building web applications."}/>
+                        <F1 title = {"Vue Js"} desc = {"Vue Js is a JavaScript framework for building user interfaces."}/>
+                        <F1 title = {"Svelte Js"} desc = {"Svelte Js is a JavaScript framework for building user interfaces."}/>
+                        <F1 title = {"Ember Js"} desc = {"Ember Js is a JavaScript framework for building web applications."}/>
+                        <F1 title = {"Backbone Js"} desc = {"Backbone Js is a JavaScript framework for building web applications."}/>
+                    </div>
+                )
+            }
+            ReactDOM.render(<App/>, document.getElementById("root"));
+        </script>
+    </body>
+</html>
